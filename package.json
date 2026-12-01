@@ -1,17 +1,18 @@
 {
   "name": "@kne-components/components-trtc-conference",
-  "version": "1.1.29",
+  "version": "1.1.30",
   "description": "用于实现一个基于trtc的视频会议系统",
   "scripts": {
     "init": "husky",
     "start": "cross-env PORT=3013 COMPONENTS_NAME=components-trtc-conference MODULES_DEV_PUBLIC_URL=/ craco start",
-    "build": "cross-env COMPONENTS_NAME=components-trtc-conference MODULES_DEV_PUBLIC_URL=components-trtc-conference craco build",
+    "build": "cross-env COMPONENTS_NAME=components-trtc-conference MODULES_DEV_PUBLIC_URL=components-trtc-conference REMOTE_ONLY=true craco build",
     "create": "modules-dev-create",
     "test": "craco test --coverage",
     "eject": "react-scripts eject",
     "prettier": "prettier --config .prettierrc --write '{src/**/*}.{js,jsx,ts,tsx,json,css,scss}'",
     "lint-staged": "npx lint-staged",
-    "build:docs": "modules-dev-build-docs"
+    "build:docs": "cross-env COMPONENTS_NAME=components-trtc-conference MODULES_DEV_PUBLIC_URL=/components-trtc-conference craco build",
+    "build:md": "modules-dev-build-docs"
   },
   "husky": {
     "hooks": {
@@ -65,7 +66,7 @@
   },
   "devDependencies": {
     "@kne/craco": "^7.1.4",
-    "@kne/modules-dev": "^2.4.21",
+    "@kne/modules-dev": "^2.5.0",
     "@kne/react-fetch": "^1.5.7",
     "@kne/react-scripts": "^5.1.6",
     "@kne/remote-loader": "^1.5.0",
