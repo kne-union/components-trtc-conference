@@ -395,11 +395,11 @@ render(<SignalExample />);
 
 ### API
 
-### ConferenceRoom
+#### ConferenceRoom
 
 会议房间主组件，管理会议视频布局、工具栏操作和全局状态。
 
-#### 属性说明
+##### 属性说明
 
 | 属性名 | 类型 | 必填 | 默认值 | 说明 |
 |--------|------|------|--------|------|
@@ -416,7 +416,7 @@ render(<SignalExample />);
 | value | object | 否 | - | 受控设置值 |
 | onChange | function | 否 | - | 设置变化回调 |
 
-#### defaultValue 结构
+##### defaultValue 结构
 
 | 字段名 | 类型 | 默认值 | 说明 |
 |--------|------|--------|------|
@@ -428,7 +428,7 @@ render(<SignalExample />);
 | microphoneId | string | - | 当前选中的麦克风设备ID |
 | cameraId | string | - | 当前选中的摄像头设备ID |
 
-#### conference 数据结构
+##### conference 数据结构
 
 | 字段名 | 类型 | 说明 |
 |--------|------|------|
@@ -437,7 +437,7 @@ render(<SignalExample />);
 | duration | number | 会议时长（分钟） |
 | options | object | 会议选项配置，包含 setting（layoutType/record/speech）、documentType、document 等 |
 
-#### actions 结构
+##### actions 结构
 
 | 字段名 | 类型 | 说明 |
 |--------|------|------|
@@ -446,18 +446,18 @@ render(<SignalExample />);
 | leave | function | 退出会议 |
 | end | function | 结束会议（仅主持人可用） |
 
-#### devices 结构
+##### devices 结构
 
 | 字段名 | 类型 | 说明 |
 |--------|------|------|
 | cameras | array | 可用摄像头列表，每项包含 deviceId 和 label |
 | microphones | array | 可用麦克风列表，每项包含 deviceId 和 label |
 
-### LayoutType
+#### LayoutType
 
 布局类型选择器组件，用于切换会议视频窗口的布局模式。
 
-#### 属性说明
+##### 属性说明
 
 | 属性名 | 类型 | 必填 | 默认值 | 说明 |
 |--------|------|------|--------|------|
@@ -465,11 +465,11 @@ render(<SignalExample />);
 | value | number | 否 | - | 受控选中的布局类型 |
 | onChange | function | 否 | - | 布局类型变化回调 |
 
-### Window
+#### Window
 
 视频窗口组件，根据布局类型渲染视频画面列表，支持文档与视频分屏显示。
 
-#### 属性说明
+##### 属性说明
 
 | 属性名 | 类型 | 必填 | 默认值 | 说明 |
 |--------|------|------|--------|------|
