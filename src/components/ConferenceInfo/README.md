@@ -239,11 +239,11 @@ render(<BaseExample />);
 
 ### API
 
-### ConferenceInfo
+#### ConferenceInfo
 
 会议信息主组件，展示会议列表和侧边栏操作菜单，支持分页浏览、创建会议、快速会议和会议管理。
 
-#### 属性说明
+##### 属性说明
 
 | 属性名 | 类型 | 必填 | 默认值 | 说明 |
 |--------|------|------|--------|------|
@@ -258,24 +258,24 @@ render(<BaseExample />);
 | apis | object | 是 | - | API接口配置对象 |
 | actions | object | 是 | - | 操作回调集合 |
 
-#### actions 结构
+##### actions 结构
 
 | 字段名 | 类型 | 说明 |
 |--------|------|------|
 | remove | function | 删除会议，参数为 `{id}` |
 | getMemberShorten | function | 获取成员短链接，参数为成员对象 |
 
-### ConferenceFormInner
+#### ConferenceFormInner
 
 会议表单内部组件，提供创建和编辑会议所需的表单字段。
 
-#### 属性说明
+##### 属性说明
 
 | 属性名 | 类型 | 必填 | 默认值 | 说明 |
 |--------|------|------|--------|------|
 | isEdit | boolean | 否 | `false` | 是否为编辑模式，编辑模式下开始时间和成员列表不可修改 |
 
-#### 表单字段
+##### 表单字段
 
 | 字段名 | 类型 | 说明 |
 |--------|------|------|
@@ -297,11 +297,11 @@ render(<BaseExample />);
 | options.setting.record | string | 录制模式：`''`不启用、`'audio'`录制音频、`'video'`录制视频 |
 | options.setting.speech | boolean | 是否开启实时语音识别 |
 
-### MemberFormInner
+#### MemberFormInner
 
 成员表单内部组件，用于编辑参会成员的昵称、头像和邮箱信息。
 
-#### 表单字段
+##### 表单字段
 
 | 字段名 | 类型 | 说明 |
 |--------|------|------|
@@ -309,11 +309,11 @@ render(<BaseExample />);
 | nickname | string | 成员昵称（必填，最长100字） |
 | email | string | 成员邮箱（需符合邮箱格式） |
 
-### ConferenceDetail
+#### ConferenceDetail
 
 会议详情组件，展示会议完整信息，包括当前用户状态、注意事项、参会人员列表、会议文档和录制资源。
 
-#### 属性说明
+##### 属性说明
 
 | 属性名 | 类型 | 必填 | 默认值 | 说明 |
 |--------|------|------|--------|------|
@@ -338,11 +338,11 @@ render(<BaseExample />);
 | onBack | function | 否 | - | 返回回调 |
 | isAdmin | boolean | 否 | - | 是否为管理员视角 |
 
-### InviteMember
+#### InviteMember
 
 邀请成员组件，生成邀请链接和会议信息文本，支持复制邀请信息或链接。
 
-#### 属性说明
+##### 属性说明
 
 | 属性名 | 类型 | 必填 | 默认值 | 说明 |
 |--------|------|------|--------|------|
@@ -350,7 +350,7 @@ render(<BaseExample />);
 | id | string | 否 | - | 会议ID |
 | disabled | boolean | 否 | - | 是否禁用邀请按钮（如人数已满时） |
 
-#### 静态方法
+##### 静态方法
 
 | 方法名 | 参数 | 返回值 | 说明 |
 |--------|------|--------|------|

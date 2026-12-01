@@ -106,11 +106,11 @@ render(<BaseExample />);
 
 ### API
 
-### ConferenceDocument
+#### ConferenceDocument
 
 会议文档展示组件，根据类型渲染不同的文档内容。
 
-#### 属性说明
+##### 属性说明
 
 | 属性名 | 类型 | 必填 | 默认值 | 说明 |
 |--------|------|------|--------|------|
@@ -124,14 +124,14 @@ render(<BaseExample />);
 | onSpeechEnd | function | 否 | - | 语音识别结束回调 |
 | getEndConferenceCallback | function | 否 | - | 获取会议结束回调函数的函数，参数为回调函数 |
 
-#### files 数据结构
+##### files 数据结构
 
 | 字段名 | 类型 | 说明 |
 |--------|------|------|
 | filename | string | 文件名 |
 | id | string | 文件ID，用于文件预览 |
 
-#### moduleProps 常用字段
+##### moduleProps 常用字段
 
 | 字段名 | 类型 | 说明 |
 |--------|------|------|
